@@ -15,7 +15,6 @@ datasciencebasic_finalproj/
 │   │   ├── q1_daily.csv         #   질문 1: 날짜별 총승차 + 달력·날씨 변수 (365행)
 │   │   └── q2_station.csv       #   질문 2: 역별 주말/평일 비율 + 시간대 특징변수 + 라벨 (607행)
 │   └── figures/                 # 두 노트북이 저장하는 그래프 11개 (보고서·발표에 사용)
-├── outputs.zip                  # data_clean·figures의 이전 사본 (내용은 data/ 안의 것과 같음)
 ├── .gitignore                   # 가상환경(venv/) 제외
 └── README.md
 ```
